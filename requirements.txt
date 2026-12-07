@@ -1,0 +1,7 @@
+torch
+transformers>=4.43
+peft>=0.11
+accelerate
+pydantic>=2
+pandas
+matplotlib
